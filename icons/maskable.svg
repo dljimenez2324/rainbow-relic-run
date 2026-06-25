@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rainbow Relic Run maskable icon">
+  <rect width="512" height="512" fill="#121019"/>
+  <rect y="0" width="512" height="86" fill="#ff5a5f"/>
+  <rect y="86" width="512" height="86" fill="#ffb347"/>
+  <rect y="172" width="512" height="86" fill="#ffe66d"/>
+  <rect y="258" width="512" height="86" fill="#62d977"/>
+  <rect y="344" width="512" height="86" fill="#4db8ff"/>
+  <rect y="430" width="512" height="82" fill="#a78bfa"/>
+  <rect x="128" y="88" width="256" height="336" fill="#201a2d"/>
+  <rect x="192" y="136" width="128" height="72" fill="#d58b61"/>
+  <rect x="176" y="208" width="160" height="112" fill="#d58b61"/>
+  <rect x="192" y="280" width="128" height="64" fill="#ff5d9e"/>
+  <rect x="216" y="296" width="24" height="24" fill="#ffe66d"/>
+  <rect x="272" y="296" width="24" height="24" fill="#ffe66d"/>
+  <rect x="184" y="120" width="144" height="40" fill="#3b243f"/>
+  <rect x="216" y="176" width="24" height="24" fill="#15111d"/>
+  <rect x="272" y="176" width="24" height="24" fill="#15111d"/>
+  <rect x="232" y="224" width="48" height="16" fill="#ff5d9e"/>
+</svg>

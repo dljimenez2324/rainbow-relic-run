@@ -1,0 +1,118 @@
+body.android-build {
+  min-height: 100dvh;
+}
+
+.android-build .game-shell {
+  gap: 0.55rem;
+  min-height: 100dvh;
+  padding: max(0.35rem, env(safe-area-inset-top)) max(0.35rem, env(safe-area-inset-right))
+    max(0.35rem, env(safe-area-inset-bottom)) max(0.35rem, env(safe-area-inset-left));
+}
+
+.android-build .topbar {
+  padding: 0.55rem 0.75rem;
+}
+
+.android-build h1 {
+  font-size: clamp(1.25rem, 3.8vw, 2rem);
+}
+
+.android-build .screen-wrap {
+  max-height: calc(100dvh - 111px);
+}
+
+.android-build .controls {
+  gap: 0.45rem 0.65rem;
+  min-height: 56px;
+  padding: 0.45rem 0.55rem;
+}
+
+.android-build .sound-button,
+.android-build .install-button {
+  min-height: 40px;
+  padding: 0.45rem 0.65rem;
+}
+
+.android-build .install-button {
+  background: var(--green);
+  box-shadow: 0 3px 0 #2b8a4a;
+}
+
+.android-build .install-button.hidden {
+  display: none;
+}
+
+.android-build .touch-controls {
+  grid-template-columns: repeat(5, 44px);
+  gap: 0.35rem;
+}
+
+.android-build .touch-controls button {
+  width: 44px;
+  height: 44px;
+  font-size: 1rem;
+}
+
+.android-build .sidebar {
+  gap: 0.55rem;
+}
+
+.android-build .panel {
+  padding: 0.75rem;
+}
+
+.android-build .hero-panel {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+
+.android-build #portrait {
+  width: 72px;
+  height: 72px;
+}
+
+.android-build .stats {
+  gap: 0.45rem;
+}
+
+.android-build .stats div {
+  padding: 0.45rem;
+}
+
+.android-build .log-panel {
+  max-height: 220px;
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .android-build .game-shell {
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 31vw);
+  }
+
+  .android-build .screen-wrap {
+    max-height: calc(100dvh - 106px);
+  }
+
+  .android-build .sidebar {
+    max-height: calc(100dvh - 0.7rem);
+    overflow: auto;
+  }
+
+  .android-build .gear-list li,
+  .android-build #log li {
+    margin: 0.24rem 0;
+  }
+}
+
+@media (orientation: portrait) {
+  .android-build .game-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .android-build .screen-wrap {
+    max-height: none;
+  }
+
+  .android-build .touch-controls {
+    margin-left: 0;
+    width: 100%;
+  }
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#201a2d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Rainbow Relic Run" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Rainbow Relic Run Android</title>
+    <link rel="manifest" href="manifest-android.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="android.css" />
+  </head>
+  <body class="android-build">
+    <main class="game-shell">
+      <section class="playfield" aria-label="Rainbow Relic Run game">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Android Pride Crawler</p>
+            <h1>Rainbow Relic Run</h1>
+          </div>
+          <div class="status-pill" id="floorLabel">Floor 1</div>
+        </header>
+
+        <div class="screen-wrap">
+          <canvas id="game" width="768" height="576" aria-label="Dungeon map"></canvas>
+          <div class="overlay" id="classSelect">
+            <div class="select-panel">
+              <p class="eyebrow">Choose Your Hero</p>
+              <h2>Pick a class</h2>
+              <div class="class-grid" id="classGrid"></div>
+            </div>
+          </div>
+          <div class="overlay hidden" id="gameOver">
+            <div class="select-panel end-panel">
+              <p class="eyebrow" id="endEyebrow">Dungeon Cleared</p>
+              <h2 id="endTitle">You found the Rainbow Relic!</h2>
+              <p id="endCopy">Your hero leaves with pockets full of loot and a suspiciously shiny crown.</p>
+              <button id="restartButton" type="button">Run Again</button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="controls">
+          <span>Move: touch pad</span>
+          <span>Attack: bump enemies</span>
+          <button class="sound-button" id="soundButton" type="button" aria-pressed="true">Sound On</button>
+          <button class="install-button hidden" id="installButton" type="button">Install</button>
+          <div class="touch-controls" aria-label="Touch controls">
+            <button type="button" data-move="0,-1" aria-label="Move up">&#9650;</button>
+            <button type="button" data-move="-1,0" aria-label="Move left">&#9664;</button>
+            <button type="button" data-wait aria-label="Wait">&#9679;</button>
+            <button type="button" data-move="1,0" aria-label="Move right">&#9654;</button>
+            <button type="button" data-move="0,1" aria-label="Move down">&#9660;</button>
+          </div>
+        </footer>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel hero-panel">
+          <canvas id="portrait" width="96" height="96" aria-hidden="true"></canvas>
+          <div>
+            <p class="eyebrow" id="className">No hero selected</p>
+            <h2 id="heroName">Waiting...</h2>
+            <p id="heroTagline">Pick a class to enter the dungeon.</p>
+          </div>
+        </section>
+
+        <section class="panel stats">
+          <div><span>Level</span><strong id="level">1</strong></div>
+          <div><span>XP</span><strong id="xp">0 / 8</strong></div>
+          <div><span>HP</span><strong id="hp">0 / 0</strong></div>
+          <div><span>Attack</span><strong id="attack">0</strong></div>
+          <div><span>Defense</span><strong id="defense">0</strong></div>
+          <div><span>Pride</span><strong id="pride">0</strong></div>
+        </section>
+
+        <section class="panel">
+          <h2>Gear</h2>
+          <ul class="gear-list" id="gearList">
+            <li>None yet</li>
+          </ul>
+        </section>
+
+        <section class="panel log-panel">
+          <h2>Run Log</h2>
+          <ol id="log"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("service-worker.js");
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "Rainbow Relic Run",
+  "short_name": "Relic Run",
+  "description": "A retro Pride dungeon crawler with touch controls, loot, leveling, music, and sound effects.",
+  "start_url": "./android.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#121019",
+  "theme_color": "#201a2d",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

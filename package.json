@@ -1,0 +1,8 @@
+{
+  "name": "rainbow-relic-run",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "node tools/serve-android.js"
+  }
+}
